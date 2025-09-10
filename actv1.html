@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link
+      rel="stylesheet"
+      href="https://stackpath.bootstrapcdn.com/bootstrap/4.4.1/css/bootstrap.min.css"
+    />
+    <script src="https://kit.fontawesome.com/996973c893.js"></script>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Baloo+Tamma+2:wght@500;700&family=Roboto+Slab:wght@400;900&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <div id="container">
+      <div id="calculator">
+        <div id="result">
+          <div id="history">
+            <p id="value"></p>
+          </div>
+          <div id="output">
+            <p id="o_value"></p>
+          </div>
+        </div>
+        <div id="keyboard">
+          <button id="clear" class="operator">C</button>
+          <button id="backspace" class="operator">←CE</button>
+          <button id="%" class="operator">%</button>
+          <button id="/" class="operator">/</button>
+          <button id="7" class="number">7</button>
+          <button id="8" class="number">8</button>
+          <button id="9" class="number">9</button>
+          <button id="*" class="operator">*</button>
+          <button id="4" class="number">4</button>
+          <button id="5" class="number">5</button>
+          <button id="6" class="number">6</button>
+          <button id="-" class="operator">-</button>
+          <button id="1" class="number">1</button>
+          <button id="2" class="number">2</button>
+          <button id="3" class="number">3</button>
+          <button id="+" class="operator">+</button>
+          <button id="empty" class="empty"></button>
+          <button id="0" class="number">0</button>
+          <button id="empty" class="empty"></button>
+          <button id="=" class="operator">=</button>
+        </div>
+      </div>
+    </div>
+    <style>
+      body {
+        font-family: "Open Sans", sans-serif;
+
+        background-color: black;
+      }
+
+      #container {
+        width: 1000px;
+
+        height: 550px;}
+
+       
+
+      #calculator {
+        width: 320px;
+
+        height: 520px;
+
+        background-color: #eaedef;
+
+        margin: 0 auto;
+
+        top: 20px;
+
+        position: relative;
+
+        border-radius: 5px;
+
+        box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2),
+          0 6px 20px 0 rgba(0, 0, 0, 0.19);
+      }
+
+      #result {
+        height: 120px;
+      }
+
+      #keyboard {
+        height: 400px;
+      }
+
+      .operator,
+      .number,
+      .empty {
+        width: 50px;
+
+        height: 50px;
+
+        margin: 15px;
+
+        float: left;
+
+        border-radius: 50%;
+
+        border-width: 0;
+
+        font-weight: bold;
+
+        font-size: 15px;
+      }
+
+      .number,
+      .empty {
+        background-color: #eaedef;
+      }
+
+      .number,
+      .operator {
+        cursor: pointer;
+      }
+
+      .operator:active,
+      .number:active {
+        font-size: 13px;
+      }
+
+      .operator:focus,
+      .number:focus,
+      .empty:focus {
+        outline: 0;
+      }
+    </style>
+  </body>
+</html>
